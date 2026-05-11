@@ -1,0 +1,6 @@
+*.csv
+*.tif
+*.nc
+*.parquet
+
+notebooks/cache_topografia/
